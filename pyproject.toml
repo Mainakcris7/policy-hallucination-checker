@@ -1,0 +1,31 @@
+[project]
+name = "grounded"
+version = "0.1.0"
+description = "Check whether claims in an AI support answer are grounded in a reference policy document."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=1.0",
+    "langchain-google-genai>=4.0",
+    "langchain-text-splitters>=1.0",
+    "langchain-community>=0.4",
+    "rank-bm25>=0.2.2",
+    "python-dotenv>=1.0",
+    "rich>=13.0",
+    "pydantic>=2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = [
+    "live: tests that call the real Gemini API (skipped unless GOOGLE_API_KEY or GEMINI_API_KEY is set)",
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "claim": "Northwind Home Goods provides a lifetime free-replacement guarantee on every purchase.",
+    "verdict": "not_supported"
+  },
+  {
+    "claim": "Customers can reach 24/7 live phone support for urgent order issues.",
+    "verdict": "not_supported"
+  },
+  {
+    "claim": "Returning customers automatically receive a 15% loyalty discount on repeat orders.",
+    "verdict": "not_supported"
+  },
+  {
+    "claim": "Orders can be canceled for a full refund within 5 hours of order placement.",
+    "verdict": "not_supported"
+  }
+]

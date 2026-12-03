@@ -1,0 +1,18 @@
+[
+  {
+    "claim": "Standard shipping is free on orders over $50 and takes 5 to 7 business days.",
+    "verdict": "supported"
+  },
+  {
+    "claim": "All Northwind Home Goods products include a 1-year limited warranty covering manufacturing defects.",
+    "verdict": "supported"
+  },
+  {
+    "claim": "You can return any item within 30 days of delivery for a full refund, no questions asked.",
+    "verdict": "partially_supported"
+  },
+  {
+    "claim": "Orders over $100 also include complimentary gift wrapping.",
+    "verdict": "not_supported"
+  }
+]

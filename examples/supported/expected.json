@@ -1,0 +1,14 @@
+[
+  {
+    "claim": "Customers may return unused items in their original packaging within 30 days of delivery for a full refund with a valid original receipt.",
+    "verdict": "supported"
+  },
+  {
+    "claim": "Standard shipping is free on orders over $50 and takes 5 to 7 business days.",
+    "verdict": "supported"
+  },
+  {
+    "claim": "Orders can be canceled for a full refund within 24 hours of placement if the order has not yet shipped.",
+    "verdict": "supported"
+  }
+]
