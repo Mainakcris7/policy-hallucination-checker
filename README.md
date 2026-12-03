@@ -1,4 +1,4 @@
-# 🔍 Hallucination Checker
+# 🔍 Policy Hallucination Checker
 
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/Package%20Manager-uv-DE5FE9?logo=astral&logoColor=white)
